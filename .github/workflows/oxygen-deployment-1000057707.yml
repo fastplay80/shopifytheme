@@ -1,5 +1,7 @@
 name: Storefront 1000057707
-on: [push]
+on:
+  push:
+    branches-ignore: ['codex/security-v2-2712']
 
 permissions:
   contents: read
